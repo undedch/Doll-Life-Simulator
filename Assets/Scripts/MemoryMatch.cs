@@ -127,7 +127,8 @@ internal sealed class MemoryMatch {
    if(r.width<5)continue;
    Fill(new Rect(r.x+1,r.y+1,r.width-2,r.height-2),found[i]?new Color(.02f,.25f,.29f,.96f):dark);
    var matrix=GUI.matrix;
-   GUIUtility.ScaleAroundPivot(new Vector2(width,1),r.center);
+   Vector3 pivot=r.center;
+   GUI.matrix=matrix*Matrix4x4.Translate(pivot)*Matrix4x4.Scale(new Vector3(width,1,1))*Matrix4x4.Translate(-pivot);
    if(up){
     var old=GUI.color;
     GUI.color=deck[i]<3?cyan:Color.white;
@@ -136,7 +137,7 @@ internal sealed class MemoryMatch {
     Text(new Rect(r.center.x-46,r.y+62,92,26),chosen[deck[i]],14,Color.white);
     if(found[i])Fill(new Rect(r.center.x-11,r.yMax-4,22,2),cyan);
    }else{
-    GUIUtility.RotateAroundPivot(45,r.center);
+    GUI.matrix=GUI.matrix*Matrix4x4.Translate(pivot)*Matrix4x4.Rotate(Quaternion.Euler(0,0,45))*Matrix4x4.Translate(-pivot);
     Fill(new Rect(r.center.x-14,r.center.y-14,28,28),DollMenuTheme.Ink(.75f));
     Fill(new Rect(r.center.x-12.5f,r.center.y-12.5f,25,25),dark);
     Fill(new Rect(r.center.x-4,r.center.y-4,8,8),cyan);
