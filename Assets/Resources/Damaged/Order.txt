@@ -1,0 +1,90 @@
+Bip001 Spine1
+Bip001 L Clavicle
+Bip001_B_L Deltoid
+Bip001 R Clavicle
+Bip001_B_L UpperArm Twist
+Bip001 Spine
+Bone_Out_Skirt_B_L_01
+Bone_Out_Skirt_B_01
+Bip001_B_NeckTwist
+Bip001_B_R Deltoid
+Bone_Hair_R_R_01
+Bip001_B_R UpperArm Twist
+Bone_Out_Skirt_B_R_01
+Bip001 R Forearm
+Bip001_B_R Elbow
+Bip001 R Hand
+Bip001_B_R Wrist
+Bip001 Head
+Bone_Hair_Ribbon_L_00
+Bone_Hair_Ribbon_R_00
+Bone_Earing_L_00
+Bone_Earing_R_00
+Bone_Earing_L_01
+Bone_Earing_R_01
+Bone_Hair_B_L_00
+Bone_Bodyribbon_L_00
+Bone_Bodyribbon_R_01
+Bone_Bodyribbon_L_02
+Bone_Bodyribbon_L_01
+Bone_Bodyribbon_R_00
+Bone_Bodyribbon_R_02
+Bone_Out_Skirt_F_R_01
+Bone_Out_Skirt_F_L_01
+Bone_Out_Skirt_R_01
+Bone_Out_Skirt_L_01
+Bone_Out_Skirt_F_L_02
+Bone_Out_Skirt_B_02
+Bone_Out_Skirt_B_L_02
+Bone_Out_Skirt_L_02
+Bone_Skirt_B_L_01
+Bone_Skirt_F_L_01
+Bone_Out_Skirt_F_R_02
+Bone_Out_Skirt_B_R_02
+Bone_Out_Skirt_R_02
+Bone_Skirt_B_R_01
+Bone_Skirt_F_R_01
+Bone_Skirt_R_01
+Bone_Skirt_F_01
+Bone_Skirt_F_02
+Bone_Skirt_F_L_02
+Bone_Skirt_B_01
+Bone_Skirt_B_02
+Bone_Skirt_B_L_02
+Bip001 Pelvis
+Bone_Skirt_F_R_02
+Bone_Skirt_B_R_02
+Bone_Skirt_R_02
+Bone_UpperArm_L_00
+Bone_UpperArm_L_01
+Bip001 R Finger0
+Bip001 R Finger01
+Bip001 R Finger02
+Bip001 R Finger11
+Bip001 R Finger1
+Bip001 R Finger12
+Bip001 R Finger21
+Bip001 R Finger2
+Bip001 R Finger22
+Bip001 R Finger31
+Bip001 R Finger3
+Bip001 R Finger32
+Bip001 R Finger41
+Bip001 R Finger4
+Bip001 R Finger42
+Bone_UpperArm_L_02
+Bone_UpperArm_L_03
+Bone_UpperArm_L_04
+Bip001 L Thigh
+Bip001 R Thigh
+Bone_Hair_B_R_00
+Bone_Hair_BB_R_00
+Bone_Hair_BB_L_00
+Bone_Hair_BB_L_01
+Bone_Hair_BB_R_01
+Bone_Thigh_L_00
+Bone_Thigh_R_00
+Bone_Thigh_L_01
+Bone_Thigh_L_02
+Bone_Thigh_R_01
+Bone_Thigh_R_02

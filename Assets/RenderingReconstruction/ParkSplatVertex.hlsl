@@ -1,0 +1,4 @@
+float3 _VirtualLightDir[4];
+
+struct Input { float4 vertex : POSITION; float3 normal : NORMAL; float2 uv : TEXCOORD0; float4 tangent:TANGENT; };
+SPIRV_Cross_Input vert(Input input) { SPIRV_Cross_Input o; float4 world=mul(unity_ObjectToWorld,input.vertex);o.gl_FragCoord=UnityObjectToClipPos(input.vertex); o.vs_TEXCOORD0=input.uv; o.vs_TEXCOORD1=world.xyz; o.vs_TEXCOORD2=UnityObjectToWorldNormal(input.normal); o.vs_TEXCOORD3=float4(normalize(UnityObjectToWorldDir(input.tangent.xyz)),input.tangent.w*unity_WorldTransformParams.w); o.vs_TEXCOORD4=normalize(mul((float3x3)unity_ObjectToWorld,float3(_SpecDirAdj.x,-_SpecDirAdj.z,_SpecDirAdj.y))+_VirtualLightDir[(int)_VirtualLightIndex].xyz);o.vs_TEXCOORD11=float4(input.uv*_SplatMap0_ST.xy+_SplatMap0_ST.zw,input.uv*_SplatMap1_ST.xy+_SplatMap1_ST.zw);o.vs_TEXCOORD12=float4(input.uv*_SplatMap2_ST.xy+_SplatMap2_ST.zw,input.uv*_SplatMap3_ST.xy+_SplatMap3_ST.zw);return o; }

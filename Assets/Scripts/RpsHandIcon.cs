@@ -1,0 +1,18 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public static class RpsHandIcon {
+
+ static Vector2 P(float x,float y)=>new Vector2(x,y);
+ static List<Vector2> Path(int icon){var p=new List<Vector2>();Vector2 current=Vector2.zero;System.Action<float,float> move=(x,y)=>{current=P(x,y);p.Add(current);};System.Action<float,float,float,float,float,float> curve=(a,b,c,d,x,y)=>{Vector2 from=current,to=P(x,y);for(int i=1;i<=12;i++){float t=i/12f,u=1-t;p.Add(u*u*u*from+3*u*u*t*P(a,b)+3*u*t*t*P(c,d)+t*t*t*to);}current=to;};
+ if(icon==0){move(18,53);curve(13,53,13,33,21,33);curve(29,33,28,42,28,52);curve(28,57,36,57,36,51);curve(36,36,33,28,42,28);curve(51,28,49,40,49,51);curve(49,57,57,57,57,51);curve(57,37,55,30,64,30);curve(73,30,71,42,71,51);curve(71,57,79,57,79,51);curve(79,39,77,35,84,35);curve(93,35,91,46,91,58);curve(98,60,94,76,87,84);curve(75,99,48,99,33,88);curve(21,79,17,67,18,53);} else if(icon==1){move(19,58);curve(11,58,12,36,20,36);curve(27,36,26,43,26,55);curve(26,61,32,61,32,54);curve(32,36,28,20,38,20);curve(47,20,44,32,44,53);curve(44,58,50,58,50,52);curve(50,29,46,11,56,11);curve(66,11,61,28,61,52);curve(61,58,67,58,67,52);curve(67,33,64,22,73,22);curve(82,22,78,43,78,60);curve(82,41,92,43,91,54);curve(91,80,79,97,55,97);curve(32,97,17,80,19,58);}
+ else {move(20,53);curve(12,53,13,39,21,39);curve(30,39,27,49,28,59);curve(28,64,35,64,35,58);curve(34,44,31,37,39,37);curve(46,37,44,51,44,58);curve(44,64,51,64,51,57);curve(51,39,46,13,55,11);curve(65,9,63,37,64,49);curve(67,34,71,13,79,17);curve(90,20,76,43,73,54);curve(84,52,91,57,88,69);curve(85,87,73,97,53,97);curve(30,97,16,81,20,53);}
+ return p;}
+ static readonly List<Vector2>[] outlines={Path(0),Path(1),Path(2)};
+ static void Stroke(Vector2 a,Vector2 b,Color c,float width){var old=GUI.matrix;GUI.matrix=old*Matrix4x4.TRS(a,Quaternion.Euler(0,0,Mathf.Atan2(b.y-a.y,b.x-a.x)*Mathf.Rad2Deg),Vector3.one);Color prior=GUI.color;GUI.color=c;GUI.DrawTexture(new Rect(0,-width/2,(b-a).magnitude,width),Texture2D.whiteTexture);GUI.color=prior;GUI.matrix=old;}
+ static readonly Texture2D[] silhouettes=new Texture2D[3];
+ static Texture2D Silhouette(int icon){if(silhouettes[icon])return silhouettes[icon];const int size=256;var points=outlines[icon];var alpha=new float[size*size];var crossings=new List<float>();for(int y=0;y<size;y++)for(int sub=0;sub<2;sub++){float row=(y+(sub+.5f)/2)*100/size;crossings.Clear();for(int i=0,j=points.Count-1;i<points.Count;j=i++){Vector2 a=points[i],b=points[j];if((a.y>row)!=(b.y>row))crossings.Add((a.x+(b.x-a.x)*(row-a.y)/(b.y-a.y))*size/100);}crossings.Sort();for(int pair=0;pair+1<crossings.Count;pair+=2){float left=crossings[pair],right=crossings[pair+1];for(int x=Mathf.Max(0,Mathf.FloorToInt(left));x<Mathf.Min(size,Mathf.CeilToInt(right));x++)alpha[(size-1-y)*size+x]+=.5f*Mathf.Clamp01(Mathf.Min(x+1,right)-Mathf.Max(x,left));}}var pixels=new Color[size*size];for(int i=0;i<pixels.Length;i++)pixels[i]=new Color(1,1,1,Mathf.Clamp01(alpha[i]));var texture=new Texture2D(size,size,TextureFormat.RGBA32,false){hideFlags=HideFlags.HideAndDontSave,filterMode=FilterMode.Bilinear};texture.SetPixels(pixels);texture.Apply();silhouettes[icon]=texture;return texture;}
+ static Texture2D handSigns;public static bool HandSignsReady {get {if(!handSigns)handSigns=Resources.Load<Texture2D>("RpsIcons/HandSigns");return handSigns;}}
+ public static void Draw(int icon,Vector2 center,Color ink){Color old=GUI.color;if(HandSignsReady){GUI.color=new Color(1,1,1,ink.a);GUI.DrawTextureWithTexCoords(new Rect(center.x-40,center.y-42,80,84),handSigns,new Rect(icon/3f,0,1/3f,1),true);}else{GUI.color=ink;GUI.DrawTexture(new Rect(center.x-30,center.y-32,60,60),Silhouette(icon));}GUI.color=old;}
+}
+

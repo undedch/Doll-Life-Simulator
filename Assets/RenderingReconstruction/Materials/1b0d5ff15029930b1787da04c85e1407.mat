@@ -1,0 +1,273 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CH10018_01_Body_Alpha / original toon
+  m_Shader: {fileID: 4800000, guid: 86d085645c1a5f843b34c1783ee2aa90, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ALPHATEST_NONE
+  - _EMISSION
+  - _OUTLINE_MINUS_AVAILABLE
+  - _RIG_NONE
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AdditionalLightCurveLUT:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 5a87c14fe46ff7e498b1917d87192cac, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DitherMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskMap:
+        m_Texture: {fileID: 2800000, guid: 62e25554c846f8945bc0d571696dad3a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MatCapMap0:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MatCapMap1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MatCapMaskMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShadeMap:
+        m_Texture: {fileID: 2800000, guid: 5a87c14fe46ff7e498b1917d87192cac, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShadowMap:
+        m_Texture: {fileID: 2800000, guid: b5624f344c5f977479c1130f25151e8c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _StockingMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AdditionalLightApplyToSpec: 0.75
+    - _AdditionalLightSharpness: 1
+    - _AdditionalLightSpecSpread: 1
+    - _AdditionalLightStrength: 1
+    - _AdditionalLightSumLimit: 0
+    - _AdditionalLightThreshold: 0.2
+    - _AdditionalRimLightMultply: 1
+    - _AdditionalRimLightThreshold: 1
+    - _AlphaTest: 0
+    - _BlendAddToMatCap0: 0
+    - _BlendAddToMatCap1: 0
+    - _BlurLevelMatcap0: 0
+    - _BlurLevelMatcap1: 0
+    - _BumpScale: 0
+    - _Cull: 2
+    - _Cutoff: 0.876
+    - _DepthOffset: 0
+    - _DitherAlpha: 0.5
+    - _DitherDirection: 0
+    - _DitherDirectionWeight: 1
+    - _DitherSource: 0
+    - _DollContourStrength: 0
+    - _DstBlend: 10
+    - _EmissionBlendType: 0
+    - _EnvLightStrength: 0
+    - _FogEnable: 0
+    - _LayerIndex: 1
+    - _MatCapIdx0: 0
+    - _MatCapIdx1: 0
+    - _MatcapBlendOnShadow: 0
+    - _MatcapExp0: 1
+    - _MatcapExp1: 1
+    - _MatcapOnShadowLevel: 1
+    - _MatcapSharpness0: 1
+    - _MatcapSharpness1: 1
+    - _MatcapStrength0: 1
+    - _MatcapStrength1: 1
+    - _MatcapThreshold0: 0
+    - _MatcapThreshold1: 0
+    - _ModelScale: 0.2
+    - _NormalEdgeAngle: 50
+    - _OuterGlowColorMask: 0
+    - _OuterGlowSourceGroupId: 0
+    - _OuterGlowStrength: 0
+    - _Outline2DWidth: 0.6
+    - _OutlineZMinRefine: 0.3
+    - _PerObjShadowCasterId: -1
+    - _RIG: 0
+    - _ReceiveShadowSharpness: 18.68
+    - _RecoveredOutlineWidth: 0.9
+    - _RimBlendSharpness: 20
+    - _RotateMatCapUV0: 0
+    - _RotateMatCapUV1: 0
+    - _SrcBlend: 5
+    - _StockingDarkColorType: 0
+    - _StockingDarkWidth: 0.5
+    - _StockingIdx: 0
+    - _StockingLightedIntensity: 0.25
+    - _StockingLightedWidth: 1
+    - _StockingPower: 1
+    - _StockingRoughness: 1
+    - _ToggleAdditionalLightCurve: 0
+    - _ToggleBumpMap: 0
+    - _ToggleDepthOffset: 0
+    - _ToggleEmission: 1
+    - _ToggleIgnoreLightColor: 0
+    - _ToggleIgnoreMainLightInRim: 0
+    - _ToggleIgnoreNormalUnmapInRim: 0
+    - _ToggleIgnoreSpecularInShadow: 1
+    - _ToggleInvSpecular: 0
+    - _ToggleOutlineMinusAvailable: 1
+    - _ToggleOutlinePass: 0
+    - _ToggleOutlineVertexColor: 1
+    - _ToggleReceiveShadows: 0
+    - _ToggleSpecular: 0
+    - _ToogleMatCap: 0
+    - _ToogleSTOCKING: 0
+    - _TweakMatCapUV0: 0
+    - _TweakMatCapUV1: 0
+    - _UseEmissionMapAlpha: 0
+    - _UseEmissionScreenUV: 0
+    - _UseSmoothNormal: 0
+    - _VirtualLightIndex: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _AdditionalLightIntensityVec0: {r: 0.5, g: 1, b: 1, a: 1}
+    - _AdditionalLightIntensityVec1: {r: 1, g: 1, b: 1, a: 1}
+    - _BackFaceColor: {r: 0, g: 0, b: 0, a: 1}
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _DollContourColor: {r: 0.18974826, g: 0.17184407, b: 0.23209417, a: 1}
+    - _EmissionColor0: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor1: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor2: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor3: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor4: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor5: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor6: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor7: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionStrengthVec0: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionStrengthVec1: {r: 1, g: 1, b: 1, a: 1}
+    - _FaceShadowParm: {r: 0.2, g: 1, b: -0.02, a: 0}
+    - _HeadBoneForward: {r: -0.00000008742278, g: 0, b: -1, a: 0}
+    - _HeadBoneRight: {r: -1, g: 0, b: 0.00000008742278, a: 0}
+    - _HeadBoneUp: {r: 0, g: 1, b: 0, a: 0}
+    - _InvSpecColor0: {r: 1, g: 1, b: 1, a: 1}
+    - _InvSpecColor1: {r: 1, g: 1, b: 1, a: 1}
+    - _InvSpecColor2: {r: 1, g: 1, b: 1, a: 1}
+    - _InvSpecColor3: {r: 1, g: 1, b: 1, a: 1}
+    - _InvSpecColor4: {r: 1, g: 1, b: 1, a: 1}
+    - _InvSpecColor5: {r: 1, g: 1, b: 1, a: 1}
+    - _InvSpecColor6: {r: 1, g: 1, b: 1, a: 1}
+    - _InvSpecColor7: {r: 1, g: 1, b: 1, a: 1}
+    - _InvSpecExpVec0: {r: 4, g: 4, b: 4, a: 4}
+    - _InvSpecExpVec1: {r: 4, g: 4, b: 4, a: 4}
+    - _InvSpecSharpnessVec0: {r: 20, g: 20, b: 20, a: 20}
+    - _InvSpecSharpnessVec1: {r: 20, g: 20, b: 20, a: 20}
+    - _InvSpecStrengthVec0: {r: 1, g: 1, b: 1, a: 1}
+    - _InvSpecStrengthVec1: {r: 1, g: 1, b: 1, a: 1}
+    - _InvSpecThresholdVec0: {r: 0.2, g: 0.2, b: 0.2, a: 0.2}
+    - _InvSpecThresholdVec1: {r: 0.2, g: 0.2, b: 0.2, a: 0.2}
+    - _MatCapColor0: {r: 1, g: 1, b: 1, a: 1}
+    - _MatCapColor1: {r: 1, g: 1, b: 1, a: 1}
+    - _NormalUnmapCenterOffset: {r: 0, g: 0, b: 0, a: 1}
+    - _NormalUnmapVec0: {r: 0, g: 0.932, b: 0, a: 0}
+    - _NormalUnmapVec1: {r: 0, g: 0, b: 0, a: 0}
+    - _OutlineColor: {r: 0, g: 0, b: 0, a: 1}
+    - _OutlineEdgeColor: {r: 0, g: 0, b: 0, a: 1}
+    - _ReceiveShadowThresholdVec0: {r: 0.858, g: 0.6, b: 0.6, a: 0.6}
+    - _ReceiveShadowThresholdVec1: {r: 0.6, g: 0.6, b: 0.6, a: 0.6}
+    - _RecoveredOutlineColor: {r: 0.23746115, g: 0.21802098, b: 0.26711732, a: 1}
+    - _RimEdgeSoftnessVec0: {r: 148.73, g: 0.46, b: 1, a: 1}
+    - _RimEdgeSoftnessVec1: {r: 1, g: 1, b: 1, a: 1}
+    - _RimIntensityVec0: {r: 0, g: 1, b: 0.5, a: 0.5}
+    - _RimIntensityVec1: {r: 0.5, g: 0.5, b: 0.5, a: 0.5}
+    - _RimLitColor0: {r: 1, g: 1, b: 1, a: 1}
+    - _RimLitColor1: {r: 1, g: 1, b: 1, a: 1}
+    - _RimLitColor2: {r: 1, g: 1, b: 1, a: 1}
+    - _RimLitColor3: {r: 1, g: 1, b: 1, a: 1}
+    - _RimLitColor4: {r: 1, g: 1, b: 1, a: 1}
+    - _RimLitColor5: {r: 1, g: 1, b: 1, a: 1}
+    - _RimLitColor6: {r: 1, g: 1, b: 1, a: 1}
+    - _RimLitColor7: {r: 1, g: 1, b: 1, a: 1}
+    - _RimLitStrengthVec0: {r: 0, g: 0.216, b: 1, a: 1}
+    - _RimLitStrengthVec1: {r: 1, g: 1, b: 1, a: 1}
+    - _RimLitThresholdVec0: {r: 1, g: 0.5, b: 0.2, a: 0.2}
+    - _RimLitThresholdVec1: {r: 0.2, g: 0.2, b: 0.2, a: 0.2}
+    - _RimShadeColor0: {r: 1, g: 1, b: 1, a: 1}
+    - _RimShadeColor1: {r: 1, g: 1, b: 1, a: 1}
+    - _RimShadeColor2: {r: 1, g: 1, b: 1, a: 1}
+    - _RimShadeColor3: {r: 1, g: 1, b: 1, a: 1}
+    - _RimShadeColor4: {r: 1, g: 1, b: 1, a: 1}
+    - _RimShadeColor5: {r: 1, g: 1, b: 1, a: 1}
+    - _RimShadeColor6: {r: 1, g: 1, b: 1, a: 1}
+    - _RimShadeColor7: {r: 1, g: 1, b: 1, a: 1}
+    - _RimShadeStrengthVec0: {r: 0, g: 0.2, b: 1, a: 1}
+    - _RimShadeStrengthVec1: {r: 1, g: 1, b: 1, a: 1}
+    - _RimShadeThresholdVec0: {r: 0, g: 0.5, b: 0.2, a: 0.2}
+    - _RimShadeThresholdVec1: {r: 0.2, g: 0.2, b: 0.2, a: 0.2}
+    - _RimWidthVec0: {r: 0, g: 1.61, b: 0.5, a: 0.5}
+    - _RimWidthVec1: {r: 0.5, g: 0.5, b: 0.5, a: 0.5}
+    - _ShadeColor0: {r: 0, g: 0, b: 0, a: 1}
+    - _ShadeColor1: {r: 0.5471698, g: 0.5471698, b: 0.5471698, a: 1}
+    - _ShadeColor2: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadeColor3: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadeColor4: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadeColor5: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadeColor6: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadeColor7: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadeSharpnessVec0: {r: 27.6, g: 20, b: 20, a: 20}
+    - _ShadeSharpnessVec1: {r: 20, g: 20, b: 20, a: 20}
+    - _ShadeThresholdVec0: {r: 1, g: 0.233, b: 0.5, a: 0.5}
+    - _ShadeThresholdVec1: {r: 0.5, g: 0.5, b: 0.5, a: 0.5}
+    - _SkirtShadowParam: {r: 1, g: 1, b: -0.02, a: 0}
+    - _SpecColor0: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor1: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor2: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor3: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor4: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor5: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor6: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor7: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecDirAdj: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecExpVec0: {r: 64, g: 4, b: 4, a: 4}
+    - _SpecExpVec1: {r: 4, g: 4, b: 4, a: 4}
+    - _SpecSharpnessVec0: {r: 348.95, g: 20, b: 20, a: 20}
+    - _SpecSharpnessVec1: {r: 20, g: 20, b: 20, a: 20}
+    - _SpecStrengthVec0: {r: 0.05, g: 1, b: 1, a: 1}
+    - _SpecStrengthVec1: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecThresholdVec0: {r: 0.056, g: 0.2, b: 0.2, a: 0.2}
+    - _SpecThresholdVec1: {r: 0.2, g: 0.2, b: 0.2, a: 0.2}
+    - _StockingColor: {r: 1, g: 1, b: 1, a: 1}
+    - _StockingColorDark: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

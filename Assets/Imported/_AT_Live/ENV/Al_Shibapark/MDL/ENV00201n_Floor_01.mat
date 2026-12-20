@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ENV00201n_Floor_01
+  m_Shader: {fileID: 4800000, guid: 90818c930a33d7d4a88f97183892cf93, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ALPHATEST_NONE
+  - _METALLICSPECGLOSSMAP
+  - _NORMALMAP
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - Outline
+  - _OUTLINE_ENABLED
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 5ab388a5301c0884abe69a56adb63bc4, type: 3}
+        m_Scale: {x: 120, y: 120}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 8867b6c3c66894541bf1e92e8cef64db, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 5ab388a5301c0884abe69a56adb63bc4, type: 3}
+        m_Scale: {x: 120, y: 120}
+        m_Offset: {x: 0, y: 0}
+    - _MaskMap:
+        m_Texture: {fileID: 2800000, guid: 983fc81d4dbd0d54f964d98e75c7ab86, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NightTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShadeMap:
+        m_Texture: {fileID: 2800000, guid: 5ab388a5301c0884abe69a56adb63bc4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AdditionalLightSharpness: 1
+    - _AdditionalLightStrength: 1
+    - _AdditionalLightThreshold: 0.2
+    - _AlphaClip: 0
+    - _AlphaTest: 0
+    - _AlphaToMask: 0
+    - _BakeSmoothness: 0.5
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _CustomShadow: 0
+    - _CustomShadowBlendWeight: 0.5
+    - _Cutoff: 0
+    - _DirectionalFresnel: 0
+    - _DitherAlpha: 0
+    - _DitherScale: 1
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EmissionStrength: 1
+    - _EnvLightStrength: 1
+    - _EnvironmentReflections: 1
+    - _FogEnable: 1
+    - _FresnelIntensity: 1
+    - _FresnelSmooth: 0.5
+    - _FresnelThreshold: 0.5
+    - _InvSpecExp: 4
+    - _InvSpecSharpness: 20
+    - _InvSpecStrength: 1
+    - _InvSpecThreshold: 0.2
+    - _MetalReflProbeIntensity: 1
+    - _Metallic: 0
+    - _NightBlend: 0
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _ReflProbeIntensity: 1
+    - _Saturation: 0
+    - _ShadeSharpness: 20
+    - _ShadeThreshold: 0.45
+    - _Smoothness: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _SpecExp: 4
+    - _SpecSharpness: 20
+    - _SpecStrength: 1
+    - _SpecThreshold: 0.2
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _ToggleBumpMap: 0
+    - _ToggleEmission: 0
+    - _ToggleIgnoreLightColor: 0
+    - _ToggleInvSpecular: 0
+    - _ToggleReceiveShadowGMask: 0
+    - _ToggleSpecular: 0
+    - _VirtualLightIndex: 0
+    - _WorkflowMode: 1
+    - _ZTest: 4
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _CustomShadowColor: {r: 0.2627451, g: 0.3019608, b: 0.4, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _InvSpecColor: {r: 1, g: 1, b: 1, a: 1}
+    - _InvSpecDirAdj: {r: 0, g: 0, b: 0, a: 1}
+    - _NightColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadeColor: {r: 0.7019608, g: 0.827451, b: 1, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _SpecDirAdj: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecTintColor: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

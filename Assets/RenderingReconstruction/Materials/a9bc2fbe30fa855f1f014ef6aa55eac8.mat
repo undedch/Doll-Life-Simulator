@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ENV00201d_Flower_01 / ENV00201d_Flower_01
+  m_Shader: {fileID: 4800000, guid: 948091681a9d2d04cb23e03562d26c96, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ALPHATEST_NONE
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 06e5995a02746504c9c778351c39a38b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskMap:
+        m_Texture: {fileID: 2800000, guid: dfcf56bf0f5cd2140b95ae6a8d648787, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NightBaseMap:
+        m_Texture: {fileID: 2800000, guid: 06e5995a02746504c9c778351c39a38b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NightBumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NightEmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NightMaskMap:
+        m_Texture: {fileID: 2800000, guid: dfcf56bf0f5cd2140b95ae6a8d648787, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NightShadeMap:
+        m_Texture: {fileID: 2800000, guid: 06e5995a02746504c9c778351c39a38b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShadeMap:
+        m_Texture: {fileID: 2800000, guid: 06e5995a02746504c9c778351c39a38b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AdditionalLightSharpness: 1
+    - _AdditionalLightStrength: 0
+    - _AdditionalLightThreshold: 0.2
+    - _AlphaClip: 1
+    - _AlphaTest: 0
+    - _AlphaToMask: 1
+    - _BakeSmoothness: 0.5
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 0
+    - _CustomShadow: 0
+    - _CustomShadowBlendWeight: 0.5
+    - _Cutoff: 0.5
+    - _DirectionalFresnel: 0
+    - _DitherAlpha: 0
+    - _DitherScale: 1
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EmissionStrength: 1
+    - _EnvLightStrength: 1
+    - _EnvironmentReflections: 1
+    - _FogEnable: 1
+    - _FresnelIntensity: 1
+    - _FresnelSmooth: 0.5
+    - _FresnelThreshold: 0.5
+    - _InvSpecExp: 2
+    - _InvSpecSharpness: 2.5
+    - _InvSpecStrength: 1
+    - _InvSpecThreshold: 0.25
+    - _MetalReflProbeIntensity: 1
+    - _Metallic: 0
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _RecoveredNightMix: 1
+    - _ReflProbeIntensity: 1
+    - _Saturation: 0
+    - _ShadeSharpness: 25
+    - _ShadeThreshold: 0.25
+    - _Smoothness: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _SpecExp: 1
+    - _SpecSharpness: 2.5
+    - _SpecStrength: 1
+    - _SpecThreshold: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _ToggleBumpMap: 0
+    - _ToggleEmission: 0
+    - _ToggleIgnoreLightColor: 0
+    - _ToggleInvSpecular: 1
+    - _ToggleReceiveShadowGMask: 0
+    - _ToggleSpecular: 1
+    - _VirtualLightIndex: 0
+    - _WorkflowMode: 1
+    - _ZTest: 4
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _CustomShadowColor: {r: 0, g: 0, b: 0, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _InvSpecColor: {r: 0.299, g: 0.39, b: 0.195, a: 1}
+    - _InvSpecDirAdj: {r: 5, g: -5, b: 5, a: 0}
+    - _ShadeColor: {r: 0.7, g: 0.9006046, b: 1, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _SpecDirAdj: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecTintColor: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

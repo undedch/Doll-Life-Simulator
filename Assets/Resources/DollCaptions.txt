@@ -1,0 +1,186 @@
+CompanyCall_001		0	Dynamis One.
+Title_001		0	Astrae Oratio.
+BattleNarrator_TrialReady		0	Trial commence!
+BattleNarrator_TrialVictory		0	Win!
+Battle_Damage_Normal_001		0	[gasps]
+Battle_Damage_Normal_002		0	[grunts]
+Battle_Damage_Normal_003		0	[sharp gasp]
+Battle_Damage_Strong_001		0	[strained grunt]
+Battle_Damage_Strong_002		0	[gasps sharply]
+Battle_Damage_Strong_003		0	[cries out]
+Battle_Damage_Weak_001		0	[soft grunt]
+Battle_Damage_Weak_002		0	[sharp breath]
+Battle_Damage_Weak_003		0	[stifled grunt]
+Battle_Death_001		0	I'm so sorry...
+Battle_Death_002		0	[fading groan]
+Battle_Dominion_001		0	A body made of wood.
+Battle_Dominion_001		1.85	A world made of earth.
+Battle_Dominion_001		3.65	Here and now, I claim my domain!
+Battle_Dominion_002		0	I hereby declare...
+Battle_Dominion_002		1.35	This is my world now!
+Battle_Dominion_002		3.85	My domain!
+Battle_Dominion_003		0	I claim my domain!
+Battle_Dominion_003		1.65	Now let the world grant me the right to exist!
+Battle_Groan_001		0	[breathy groan]
+Battle_Groan_002		0	[short grunt]
+Battle_Groan_003		0	[strained exhale]
+Battle_Intro_001		0	I look forward to working with you.
+Battle_Intro_002		0	I will now face the trial.
+Battle_LinkUltimateSkill_003		0	I'm next!
+Battle_LinkUltimateSkill_003		3.1	[battle cry]
+Battle_NS01_001		0	Ready!
+Battle_NS01_001_a		0	[short yell]
+Battle_NS01_001_b		0	[sharp yell]
+Battle_NS01_002		0	Here I go!
+Battle_NS01_002_a		0	[exhales]
+Battle_NS01_002_b		0	[grunts]
+Battle_NS01_003		0	Attacking!
+Battle_NS01_003_a		0	[short yell]
+Battle_NS01_003_b		0	[sharp yell]
+Battle_NS02_001		0	Brace yourself!
+Battle_NS02_001_a		0	[short yell]
+Battle_NS02_002		0	Over here!
+Battle_NS02_002_a		0	[exhales]
+Battle_NS02_003		0	[battle cry]
+Battle_NS03_001		0	[battle cry]
+Battle_NS03_002		0	[forceful exhale]
+Battle_NS03_003		0	Take this!
+Battle_Shout_Normal_001		0	[sharp yell]
+Battle_Shout_Normal_002		0	[short exhale]
+Battle_Shout_Normal_003		0	[short yell]
+Battle_Shout_Normal_004		0	[battle cry]
+Battle_Shout_Normal_005		0	[grunt]
+Battle_Shout_Strong_001		0	[strained yell]
+Battle_Shout_Strong_002		0	[forceful yell]
+Battle_Shout_Strong_003		0	[long battle cry]
+Battle_Shout_Weak_001		0	[quick breath]
+Battle_Shout_Weak_002		0	[short yell]
+Battle_Shout_Weak_003		0	[sharp breath]
+Battle_Shout_Weak_004		0	[short yell]
+Battle_Shout_Weak_005		0	[grunt]
+Battle_SSE_001		0	Now it's my turn!
+Battle_SSE_002		0	I'm your opponent!
+Battle_UltimateSkill_001		0	A spear of earth, forged by magic.
+Battle_UltimateSkill_001		2.65	Telum Arboris!
+Battle_UltimateSkill_002		0	Prepare yourself.
+Battle_UltimateSkill_002		1.6	[battle cry]
+Battle_UltimateSkill_002		2.8	Telum Arboris!
+Battle_UltimateSkill_003		0	Here I go!
+Battle_UltimateSkill_003		1.86	Telum Arboris!
+Battle_UltimateSkill_EX_001		0	A mage's weapon, forged from sacred wood.
+Battle_UltimateSkill_EX_001		2.85	Here I go!
+Battle_UltimateSkill_EX_001		3.8	Telum Arboris!
+Battle_Victory_001		0	We won this trial by combat!
+CostumeRoom_Intro_001		0	I look forward to working with you.
+Gacha_001		0	Allow me to introduce myself once more, my king.
+Gacha_001		3.75	I am a doll.
+Gacha_001		5.5	A doll made of wood.
+Gacha_001		7.95	I have no name, so call me whatever you wish.
+Gacha_001		12.05	Once again, I will live for you.
+GreatTemple_A_AfterPat_001	AfterPatA	0	Are you having fun?
+GreatTemple_A_ChapterMission_002		0	All of our work is done.
+GreatTemple_A_ChapterMission_002		3.6	Well done.
+GreatTemple_A_ChapterMission_002		5.85	Please don't push yourself too hard.
+GreatTemple_A_Craft_GreatSuccess_001		0	This... is a rare result indeed.
+GreatTemple_A_Craft_GreatSuccess_001		3.8	Just as I expected of you.
+GreatTemple_A_Craft_Success_001		0	It's done, Shunin.
+GreatTemple_A_Craft_Success_002		0	Process complete. Here you are.
+GreatTemple_A_Enhance_001		0	This temple's divine rank has risen.
+GreatTemple_A_Enhance_002		0	Well done, my king.
+GreatTemple_A_Enhance_002		2.95	The temple has been strengthened.
+GreatTemple_A_Enter_001	Greeting	0	I've been waiting for you, my king.
+GreatTemple_A_Enter_002		0	You're here. I've been waiting for you.
+GreatTemple_A_HiddenTouch_001		0	Yes, that's my leg.
+GreatTemple_A_HiddenTouch_001		4.05	Um... of course I can feel it.
+GreatTemple_A_HiddenTouch_001		7.9	I'm a magical doll, after all.
+GreatTemple_A_HiddenTouch_002		0	That... tickles.
+GreatTemple_A_Mission_001		0	Mission complete.
+GreatTemple_A_Mission_001		2.35	Well done.
+GreatTemple_A_Mission_002		0	I've confirmed the mission is complete.
+GreatTemple_A_Mission_002		3.25	I look forward to working with you again.
+GreatTemple_A_Offer_001		0	I've received it, my king.
+GreatTemple_A_Offer_002		0	Yes, that's everything for now.
+GreatTemple_A_Offer_002		3.4	Thank you for your hard work.
+GreatTemple_A_Pat_001	PatA	0	[soft murmur]
+GreatTemple_A_Pat_001	PatA	2.4	[sighs]
+GreatTemple_A_Touch_001	Touch	0	Is there something you need?
+GreatTemple_A_Touch_001	Touch	2.42	Just say the word.
+GreatTemple_A_Touch_002		0	As acting priestess of this temple,
+GreatTemple_A_Touch_002		2.52	I await your orders, my king.
+GreatTemple_A_Touch_003		0	Even with a body like this,
+GreatTemple_A_Touch_003		2.9	if it is your will, my king,
+GreatTemple_A_Touch_003		5.1	I will grant your every wish.
+GreatTemple_A_Touch_004		0	I'm doing the work the director was supposed to do.
+GreatTemple_A_Touch_004		4.4	In other words, I'm just passing the time.
+GreatTemple_A_Touch_005		0	I'm getting sleepy.
+GreatTemple_A_Touch_005		2.6	Shall we rest for a bit?
+GreatTemple_A_Touch_005		5.9	Oh... never mind.
+GreatTemple_B_AfterPat_001	AfterPatB	0	If you could pet me just a little longer...
+GreatTemple_B_ChapterMission_002		0	That brings all our work to an end.
+GreatTemple_B_ChapterMission_002		5.32	That was quite a workload.
+GreatTemple_B_ChapterMission_002		8.78	Before we start the next task,
+GreatTemple_B_ChapterMission_002		11.1	why don't you rest a little, Shunin?
+GreatTemple_B_Craft_GreatSuccess_001		0	What an unusual result.
+GreatTemple_B_Craft_GreatSuccess_001		3.3	Congratulations, Shunin.
+GreatTemple_B_Craft_Success_001		0	I'm glad if I could be of any help.
+GreatTemple_B_Craft_Success_002		0	Will this be all right?
+GreatTemple_B_Enhance_001		0	This temple's divine rank has changed again.
+GreatTemple_B_Enhance_001		3.9	Well done, my king.
+GreatTemple_B_Enhance_002		0	I sense a change in the divinity within this temple.
+GreatTemple_B_Enter_001		0	[sleepy murmur]
+GreatTemple_B_Enter_001		2.0	Oh... I must have dozed off.
+GreatTemple_B_Enter_002		0	Oh, my king...
+GreatTemple_B_Enter_002		2.95	I've been waiting...
+GreatTemple_B_Enter_002		5.3	[yawns]
+GreatTemple_B_Enter_002		8.2	I'm sleepy.
+GreatTemple_B_HiddenTouch_001		0	That's my leg, though...
+GreatTemple_B_HiddenTouch_002		0	Of course I'm ticklish too, you know.
+GreatTemple_B_Mission_001		0	Mission complete.
+GreatTemple_B_Mission_001		3.65	Yes... well done.
+GreatTemple_B_Mission_002		0	So soon?
+GreatTemple_B_Mission_002		2.45	That was incredibly fast, Shunin.
+GreatTemple_B_Offer_001		0	I've presented the offering.
+GreatTemple_B_Offer_001		3.0	Yes. It's my duty, after all.
+GreatTemple_B_Offer_002		0	Yes, I've received it safely.
+GreatTemple_B_Offer_002		3.83	Thank you again for your hard work.
+GreatTemple_B_Pat_001	PatB	0	[soft hum]
+GreatTemple_B_Pat_001	PatB	2.55	[chuckles]
+GreatTemple_B_Touch_001		0	I'm serving as the priestess of this temple.
+GreatTemple_B_Touch_001		4.15	If you need anything, just ask.
+GreatTemple_B_Touch_002		0	My king... my Shunin.
+GreatTemple_B_Touch_002		3.05	Is there anything I can help you with?
+GreatTemple_B_Touch_003		0	I had a dream.
+GreatTemple_B_Touch_003		2.35	What was it about, you ask?
+GreatTemple_B_Touch_003		5.38	I forgot.
+GreatTemple_B_Touch_004		0	One thing I remember...
+GreatTemple_B_Touch_004		2.6	I could hear the waves.
+GreatTemple_B_Touch_005		0	The presence on the other side of this temple...
+GreatTemple_B_Touch_005		4.25	Could it be...
+GreatTemple_B_Touch_005		7.0	No. I must be overthinking it.
+GreatTemple_LevelUp_1to2_001		0	[sleepy murmur]
+GreatTemple_LevelUp_2to3_001		0	Were you looking for me?
+GreatTemple_LevelUp_2to3_001		3.9	In that long dream...
+GreatTemple_LevelUp_2to3_001		8.2	the one thing I remembered was your voice.
+GrowUp_LevelUp_001		0	I think I got a little stronger.
+GrowUp_LevelUp_002	UppiesGood	0	That feels nice.
+GrowUp_LevelUp_003		0	I can definitely tell the difference.
+GrowUp_LevelUp_004		0	Yes. This should help a little.
+GrowUp_StarRankUp_001		0	The laws of magic shouldn't allow me to exist.
+GrowUp_StarRankUp_001		5.65	But she tends to ignore the rules.
+GrowUp_StarRankUp_001		10.0	I suppose that's why I can grow like this.
+GrowUp_StarRankUp_002		0	Alchemy, Kabbalah, demonology, sacred relics...
+GrowUp_StarRankUp_002		5.6	Those are what sustain this body of mine,
+GrowUp_StarRankUp_002		8.1	a body made of nothing more than wood.
+GrowUp_StarRankUp_002		11.2	Am I really a mage worth investing in, my king?
+GrowUp_StarRankUp_002		17.75	I shouldn't say things like that, you say?
+GrowUp_StarRankUp_003		0	Mysteries, secret arts,
+GrowUp_StarRankUp_003		2.45	the movements of the stars, people's prayers...
+GrowUp_StarRankUp_003		6.1	Through all these things,
+GrowUp_StarRankUp_003		8.6	I take shape in this world.
+GrowUp_StarRankUp_004		0	As always, people will one day return to the earth.
+GrowUp_StarRankUp_004		4.0	And I suppose I'll return to wood.
+GrowUp_StarRankUp_004		8.35	What meaning lies in everything
+GrowUp_StarRankUp_004		11.45	we encounter along the way?
+GrowUp_StarRankUp_005		0	Even a body made of wood cannot help but dream.
+GrowUp_StarRankUp_005		4.7	Where do dreams come from?
+GrowUp_StarRankUp_005		8.6	And magic...?

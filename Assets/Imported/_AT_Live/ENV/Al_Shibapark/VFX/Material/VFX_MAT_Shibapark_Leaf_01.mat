@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: VFX_MAT_Shibapark_Leaf_01
+  m_Shader: {fileID: 4800000, guid: 90818c930a33d7d4a88f97183892cf93, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _TEXDISTORT_CH_R
+  - _TEXDIS_GRADIR_RIGHT
+  - _TEXMAIN_WRAPMODE_REPEAT_REPEAT
+  - _TEXMASK_GRADIR_RIGHT
+  - _TEXMASK_WRAPMODE_REPEAT_REPEAT
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: a7c894bb5800a9146aee10da7c7ed2b7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NightTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TexMain:
+        m_Texture: {fileID: 2800000, guid: a7c894bb5800a9146aee10da7c7ed2b7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TexMask:
+        m_Texture: {fileID: 2800000, guid: a7c894bb5800a9146aee10da7c7ed2b7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaPremultiplyOn: 0
+    - _BlendOP: 0
+    - _Cull: 0
+    - _Cutoff: 0.35
+    - _DstBlend: 10
+    - _DstBlendAlpha: 10
+    - _G_Main_Distort_Use: 1
+    - _G_Mask_Distort_Use: 1
+    - _Main_Distort_Use: 1
+    - _Mask_Distort_Use: 1
+    - _Mat_Intensity: 1
+    - _Mat_Opacity: 1
+    - _NightBlend: 0
+    - _OuterGlowColorMask: 0
+    - _OuterGlowSourceGroupId: 0
+    - _OuterGlow_Mask: 0
+    - _OuterGlow_Str: 0
+    - _SoftParticle: 1
+    - _SoftParticleFarFade: 2
+    - _SoftParticleNearFade1: 0.1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _TexDis_2nd_Chpicker: 0
+    - _TexDis_2nd_Speed_X: 0
+    - _TexDis_2nd_Speed_Y: 0
+    - _TexDis_2nd_Tex_Invert: 0
+    - _TexDis_2nd_Value_X: 0
+    - _TexDis_2nd_Value_Y: 0
+    - _TexDis_Speed_X: 0
+    - _TexDis_Speed_Y: 0
+    - _TexDis_Tex_Invert: 0
+    - _TexDis_Value_X: 0
+    - _TexDis_Value_Y: 0
+    - _TexDistort_Chpicker: 0
+    - _TexMain_Chpicker: 0
+    - _TexMain_Dissolve_Feather: 0
+    - _TexMain_Dissolve_Value: 0
+    - _TexMain_Speed_X: 0
+    - _TexMain_Speed_Y: 0
+    - _TexMain_Tex_Invert: 0
+    - _TexMain_Value: 5
+    - _TexMain_WrapMode: 0
+    - _TexMask_Chpicker: 1
+    - _TexMask_Dissolve_Feather: 0
+    - _TexMask_Dissolve_Value: 0
+    - _TexMask_Main_A_Use: 1
+    - _TexMask_Speed_X: 0
+    - _TexMask_Speed_Y: 0
+    - _TexMask_Tex_Invert: 1
+    - _TexMask_Value: 1
+    - _TexMask_WrapMode: 0
+    - _TexMask_invert: 1
+    - _ZOffsetFactor: 0
+    - _ZOffsetUnits: 0
+    - _ZTest: 4
+    - _ZWrite: 0
+    - _Ztest: 4
+    - _invert_color: 1
+    m_Colors:
+    - _CD1_TexDis_2nd_Gra_Offset_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_TexDis_2nd_Gra_Offset_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_TexDis_Gra_Offset_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_TexDis_Gra_Offset_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_TexMain_Gra_Offset_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_TexMain_Gra_Offset_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_TexMask_Gra_Offset_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_TexMask_Gra_Offset_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texdistort_2nd_Offset_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texdistort_2nd_Offset_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texdistort_2nd_Tiling_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texdistort_2nd_Tiling_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texdistort_Offset_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texdistort_Offset_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texdistort_Tiling_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texdistort_Tiling_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texmain_Offset_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texmain_Offset_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texmain_Tiling_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texmain_Tiling_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texmask_Offset_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texmask_Offset_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texmask_Tiling_X: {r: 0, g: 0, b: 0, a: 0}
+    - _CD1_Texmask_Tiling_Y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_Main_Value: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_Main_dissolve_feather: {r: 0, g: 0, b: 1, a: 0}
+    - _CD2_Main_dissolve_value: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_Mask_Value: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_Mask_dissolve_feather: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_Mask_dissolve_value: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_TexDistort_2nd_Chpicker: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_TexDistort_Chpicker: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_TexMain_Chpicker: {r: 1, g: 0, b: 0, a: 0}
+    - _CD2_TexMask_Chpicker: {r: 0, g: 1, b: 0, a: 0}
+    - _CD2_distort_2nd_value_x: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_distort_2nd_value_y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_distort_value_x: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_distort_value_y: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_mat_int: {r: 0, g: 0, b: 0, a: 0}
+    - _CD2_mat_opacity: {r: 0, g: 0, b: 0, a: 0}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _MainColor: {r: 0.52711535, g: 0.4910209, b: 0.98225087, a: 1}
+    - _NightColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SubColor: {r: 0.19461787, g: 0.18447503, b: 0.5332766, a: 1}
+    - _TexDis_2nd_Gra_Dir: {r: 0, g: 0, b: 0, a: 0}
+    - _TexDis_Gra_Dir: {r: 0, g: 0, b: 0, a: 0}
+    - _TexDistort_2nd: {r: 1, g: 1, b: 0, a: 0}
+    - _TexMain_Gra_Dir: {r: 0, g: 0, b: 0, a: 0}
+    - _TexMask_Gra_Dir: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

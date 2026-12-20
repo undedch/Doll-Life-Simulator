@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: WP10018_01_Original / original toon
+  m_Shader: {fileID: 4800000, guid: 43837a55ca0233041a35a3a2d7ad0227, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ALPHATEST_NONE
+  - _EMISSION
+  - _OUTLINE_MINUS_AVAILABLE
+  - _RIG_NONE
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AdditionalLightCurveLUT:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 6d4402f0cab1c3e4782a803d6b62a1b7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DitherMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskMap:
+        m_Texture: {fileID: 2800000, guid: a1afd24f5c7469b48b5aed5adba21014, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShadeMap:
+        m_Texture: {fileID: 2800000, guid: 1a7c31fd8834f8047929056689dc28e7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AdditionalLightApplyToSpec: 0.75
+    - _AdditionalLightIntensity: 1
+    - _AdditionalLightSharpness: 50
+    - _AdditionalLightSpecSpread: 1
+    - _AdditionalLightStrength: 1
+    - _AdditionalLightSumLimit: 0
+    - _AdditionalLightThreshold: 0.2
+    - _AdditionalRimLightMultply: 1
+    - _AdditionalRimLightThreshold: 1
+    - _AlphaTest: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DepthOffset: 0
+    - _DitherAlpha: 0
+    - _DitherDirection: 0
+    - _DitherDirectionWeight: 1
+    - _DitherSource: 0
+    - _DstBlend: 0
+    - _EmissionBlendType: 0
+    - _EmissionStrength: 1
+    - _EnvLightStrength: 0
+    - _FogEnable: 0
+    - _HairBlendAlpha: 0.15
+    - _InvSpecExp: 4
+    - _InvSpecSharpness: 20
+    - _InvSpecStrength: 1
+    - _InvSpecThreshold: 0.2
+    - _ModelScale: 0.1
+    - _NormalEdgeAngle: 50
+    - _NormalUnmap: 0
+    - _OuterGlowColorMask: 0
+    - _OuterGlowSourceGroupId: 0
+    - _OuterGlowStrength: 0
+    - _Outline2DWidth: 0.7
+    - _OutlineZMinRefine: 0.3
+    - _PerObjShadowCasterId: -1
+    - _RIG: 0
+    - _ReceiveShadowSharpness: 20
+    - _ReceiveShadowThreshold: 0.6
+    - _RecoveredOutlineWidth: 0.65
+    - _RimBlendSharpness: 20
+    - _RimEdgeSoftness: 1
+    - _RimIntensity: 0.5
+    - _RimLitStrength: 1
+    - _RimLitThreshold: 0.2
+    - _RimShadeStrength: 1
+    - _RimShadeThreshold: 0.2
+    - _RimWidth: 0.5
+    - _ShadeSharpness: 20
+    - _ShadeThreshold: 0.5
+    - _SpecExp: 4
+    - _SpecSharpness: 20
+    - _SpecStrength: 1
+    - _SpecThreshold: 0.2
+    - _SrcBlend: 1
+    - _ToggleAdditionalLightCurve: 0
+    - _ToggleBumpMap: 0
+    - _ToggleDepthOffset: 0
+    - _ToggleEmission: 1
+    - _ToggleIgnoreLightColor: 0
+    - _ToggleIgnoreMainLightInRim: 0
+    - _ToggleIgnoreNormalUnmapInRim: 0
+    - _ToggleIgnoreSpecularInShadow: 0
+    - _ToggleInvSpecular: 0
+    - _ToggleOutlineMinusAvailable: 1
+    - _ToggleOutlinePass: 1
+    - _ToggleOutlineVertexColor: 1
+    - _ToggleReceiveShadows: 0
+    - _ToggleSpecular: 1
+    - _UseEmissionMapAlpha: 0
+    - _UseEmissionScreenUV: 0
+    - _UseSmoothNormal: 0
+    - _VirtualLightIndex: 2
+    - _ZWrite: 1
+    m_Colors:
+    - _BackFaceColor: {r: 1, g: 1, b: 1, a: 1}
+    - _BaseColor: {r: 0.78, g: 0.84, b: 0.88, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _HeadBoneForward: {r: -0.00000008742278, g: 0, b: -1, a: 0}
+    - _HeadBoneRight: {r: -1, g: 0, b: 0.00000008742278, a: 0}
+    - _HeadBoneUp: {r: 0, g: 1, b: 0, a: 0}
+    - _InvSpecColor: {r: 1, g: 1, b: 1, a: 1}
+    - _NormalUnmapCenterOffset: {r: 0, g: 0, b: 0, a: 1}
+    - _OutlineColor: {r: 1, g: 1, b: 1, a: 1}
+    - _OutlineEdgeColor: {r: 0, g: 0, b: 0, a: 1}
+    - _RecoveredOutlineColor: {r: 1, g: 1, b: 1, a: 1}
+    - _RimLitColor: {r: 1, g: 1, b: 1, a: 1}
+    - _RimShadeColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadeColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecDirAdj: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

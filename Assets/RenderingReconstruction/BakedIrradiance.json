@@ -1,0 +1,25 @@
+{
+  "probes": 23280,
+  "cells": 8,
+  "dimensions": [
+    61,
+    11,
+    81
+  ],
+  "minimum": {
+    "x": -45.0,
+    "y": -3.0,
+    "z": -45.0
+  },
+  "maximum": {
+    "x": 45.0,
+    "y": 12.0,
+    "z": 75.0
+  },
+  "spacing": 1.5,
+  "farSamples": 11185,
+  "encoding": "RGBAHalf: xyz=L1 directional irradiance, w=L0; trilinear regular-grid preview resampling; original APV brick sampling is not preserved",
+  "source": "Assets/Imported/_AT_Live/ENV/Al_Shibapark/Al_Shibapark_01_n.unity",
+  "l0Minimum": 0.0,
+  "l0Maximum": 22.796875
+}
